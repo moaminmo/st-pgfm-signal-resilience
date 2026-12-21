@@ -1,0 +1,81 @@
+# Experiment configuration for Physics-Constrained Spatio-Temporal Flow Matching
+# in resilient networked traffic signal control.
+
+project:
+  name: st_pgfm_traffic_resilience
+  seed: 42
+  eval_seeds: [101, 202, 303, 404, 505]
+
+simulation:
+  step_length_s: 1.0
+  control_interval_s: 10
+  yellow_duration_s: 3
+  episode_duration_s: 2400  # 240 control steps (40 min non-stationary profile)
+  max_pressure_gamma: 0.5
+  detector_range_m: 150.0
+  halting_speed_mps: 0.5
+  vehicle_length_eff_m: 7.5  # vehicle length (5.0m) + minGap (2.5m)
+
+networks:
+  grid_4x4:
+    type: grid
+    rows: 4
+    cols: 4
+    block_length_m: 250.0
+    attach_length_m: 200.0
+    lanes: 2
+    speed_mps: 13.89
+    demand_profile:
+      # (start_s, end_s, total_arrival_rate_veh_per_s, arterial_bias)
+      - [0, 600, 0.90, 0.50]
+      - [600, 1600, 2.25, 0.68]
+      - [1600, 2400, 0.45, 0.50]
+
+  arterial_3x4:
+    type: heterogeneous_arterial
+    rows: 3
+    cols: 4
+    # Unequal spacings along E-W arterial (cols) and N-S cross streets (rows)
+    col_spacings_m: [200.0, 180.0, 320.0, 220.0, 200.0]
+    row_spacings_m: [200.0, 200.0, 280.0, 200.0]
+    arterial_row: 1
+    arterial_lanes: 3
+    arterial_speed_mps: 16.67
+    cross_lanes: 2
+    cross_speed_mps: 11.11
+    demand_profile:
+      - [0, 600, 0.80, 0.55]
+      - [600, 1600, 2.05, 0.75]
+      - [1600, 2400, 0.40, 0.55]
+
+sensing:
+  cv_penetration_default: 0.40
+  cv_penetration_sweep: [0.20, 0.40, 0.60]
+  loop_queue_noise_std: 0.50
+  loop_occ_noise_std: 0.02
+
+attacks:
+  max_rate_delta_veh: 3.0       # Max physically plausible step delta per 10s
+  default_duration_steps: 45
+  target_cluster_size: 4
+  slow_ramp_rate_veh: 0.65
+  v2i_ghost_vehicles: 6.0
+
+model:
+  history_window: 8
+  hidden_dim: 96
+  gat_heads: 4
+  flow_steps_default: 2
+  flow_steps_sweep: [1, 2, 4, 8]
+  prior_sigma: 0.35
+  epochs: 40
+  batch_size: 256
+  lr: 1.0e-3
+  weight_decay: 1.0e-4
+  conformal_alpha: 0.05
+
+modal:
+  app_name: trc-stpgfm-traffic-resilience
+  volume_name: trc-stpgfm-data
+  gpu: L4
+  timeout_s: 1800

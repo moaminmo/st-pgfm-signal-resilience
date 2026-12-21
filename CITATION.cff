@@ -1,0 +1,24 @@
+cff-version: 1.2.0
+message: "If you use this codebase, trained checkpoints, or multi-network SUMO FDIA benchmark, please cite this work."
+title: "Physics-Guided Spatio-Temporal Conditional Flow Matching for Cyber-Resilient Multi-Source Networked Traffic Signal Control"
+type: software
+license: MIT
+repository-code: "https://github.com/moaminmo/st-pgfm-signal-resilience"
+authors:
+  - family-names: Moradi
+    given-names: Mohammad Amin
+    affiliation: "School of Architecture and Engineering, University College of Rouzbahan, Mazandaran, Iran"
+  - family-names: Moradi
+    given-names: Zahra
+    email: "zahra_moradi@modares.ac.ir"
+    affiliation: "Department of Geography and Urban Planning, Faculty of Humanities, Tarbiat Modares University, Tehran, Iran"
+  - family-names: Niazkar
+    given-names: Navid
+    affiliation: "Department of Mathematics and Industrial Engineering, Polytechnique Montréal, Montreal, Quebec, Canada"
+keywords:
+  - traffic signal control
+  - false data injection attack
+  - conditional flow matching
+  - conformal anomaly localization
+  - connected vehicles
+  - SUMO

@@ -1,0 +1,22 @@
+# Python / virtual environments
+.venv/
+env_sumo/
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+*.egg-info/
+dist/
+build/
+
+# Manuscript submission binaries & publisher author guides (kept local)
+manuscript/
+guide-for-authors.md
+Call for papers2026.md
+
+# Secrets, logs, OS artifacts
+.env
+.env.*
+*.log
+.DS_Store
+Thumbs.db
