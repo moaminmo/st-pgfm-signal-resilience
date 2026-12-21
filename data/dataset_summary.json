@@ -1,0 +1,22 @@
+{
+  "grid_4x4": {
+    "nodes": 16,
+    "steps_per_ep": 240,
+    "train_episodes": 24,
+    "train_transitions": 92160,
+    "cal_episodes": 6,
+    "mean_queue_train": 3.3360812664031982,
+    "p95_queue_train": 24.0,
+    "max_queue_train": 62.0
+  },
+  "arterial_3x4": {
+    "nodes": 12,
+    "steps_per_ep": 240,
+    "train_episodes": 18,
+    "train_transitions": 51840,
+    "cal_episodes": 6,
+    "mean_queue_train": 2.9423418045043945,
+    "p95_queue_train": 17.0,
+    "max_queue_train": 78.0
+  }
+}
