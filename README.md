@@ -1,6 +1,6 @@
 # ST-PGFM: Physics-Guided Spatio-Temporal Conditional Flow Matching for Cyber-Resilient Multi-Source Networked Traffic Signal Control
 
-Official code, Eclipse SUMO 1.29.0 network generators, trained weights, and closed-loop evaluation suite accompanying our manuscript submitted to *Transportation Research Part C: Emerging Technologies*.
+> **Publication Status:** This repository provides the reference implementation, Eclipse SUMO 1.29.0 network generators, trained checkpoints, and closed-loop evaluation suite for a **submitted manuscript currently under peer review** at *Transportation Research Part C: Emerging Technologies* (not yet published). Bibliographic details and DOI links will be updated once the review process concludes.
 
 **Authors**
 - **Mohammad Amin Moradi** — School of Architecture and Engineering, University College of Rouzbahan, Mazandaran, Iran
@@ -134,14 +134,14 @@ Source code is released under the MIT License (see `LICENSE`). Benchmark telemet
 
 ## Citation
 
-If you find this codebase, dataset, or benchmark suite helpful in your research, please cite:
+The associated manuscript is **currently submitted and under peer review (unpublished)**. Until final publication and DOI assignment, please cite this repository and submitted work as:
 
 ```bibtex
-@article{moradi2026stpgfm,
-  title   = {Physics-Guided Spatio-Temporal Conditional Flow Matching for Cyber-Resilient Multi-Source Networked Traffic Signal Control},
-  author  = {Moradi, Mohammad Amin and Moradi, Zahra and Niazkar, Navid},
-  journal = {Transportation Research Part C: Emerging Technologies},
-  year    = {2026},
-  note    = {Submitted manuscript; code and benchmark dataset available at https://github.com/moaminmo/st-pgfm-signal-resilience}
+@misc{moradi2026stpgfm,
+  title        = {Physics-Guided Spatio-Temporal Conditional Flow Matching for Cyber-Resilient Multi-Source Networked Traffic Signal Control},
+  author       = {Moradi, Mohammad Amin and Moradi, Zahra and Niazkar, Navid},
+  year         = {2026},
+  howpublished = {Manuscript submitted to Transportation Research Part C: Emerging Technologies (under review, unpublished)},
+  url          = {https://github.com/moaminmo/st-pgfm-signal-resilience}
 }
 ```

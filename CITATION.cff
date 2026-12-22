@@ -1,5 +1,5 @@
 cff-version: 1.2.0
-message: "If you use this codebase, trained checkpoints, or multi-network SUMO FDIA benchmark, please cite this work."
+message: "This codebase and multi-network SUMO FDIA benchmark accompany a manuscript currently submitted and under review (not yet published). Until publication, please cite as follows."
 title: "Physics-Guided Spatio-Temporal Conditional Flow Matching for Cyber-Resilient Multi-Source Networked Traffic Signal Control"
 type: software
 license: MIT
